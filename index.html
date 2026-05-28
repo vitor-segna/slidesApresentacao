@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apresentação: IA & Segurança - Facchini</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="dark-theme">
+    <div class="app-container">
+        <!-- Main Presentation Area -->
+        <main class="presentation-area">
+            <!-- Progress Bar -->
+            <div class="progress-container">
+                <div class="progress-bar" id="progressBar"></div>
+            </div>
+
+            <!-- Slides Wrapper -->
+            <div class="slides-container" id="slidesContainer">
+                
+                <!-- Slide 1: Introdução -->
+                <section class="slide active" id="slide-1" data-slide="1">
+                    <div class="slide-content grid-split">
+                        <div class="slide-text">
+                            <div class="badge red-badge">FACCHINI • PROTÓTIPO</div>
+                            <h1 class="main-title">Segurança do Trabalho Inteligente</h1>
+                            <p class="subtitle">Monitoramento automatizado de EPI com Visão Computacional</p>
+                            
+                            <div class="divider"></div>
+                            
+                            <p class="description">
+                                Um protótipo de sistema web focado na integridade dos colaboradores, utilizando as câmeras da empresa para reconhecer de forma automática o uso de óculos de proteção.
+                            </p>
+                            
+                            <div class="slide-footer-info">
+                                <span>Apresentador: Inteligência Artificial e Desafios</span>
+                            </div>
+                        </div>
+                        <div class="slide-visual center-flex">
+                            <div class="mockup-wrapper">
+                                <div class="visual-card mockup-card">
+                                    <div class="mockup-header">
+                                        <span class="dot red"></span>
+                                        <span class="dot yellow"></span>
+                                        <span class="dot green"></span>
+                                        <span class="mockup-title">FACCHINI AI-CAMERA 01</span>
+                                    </div>
+                                    <div class="mockup-body">
+                                        <img src="assets/ai_detection_mockup.png" alt="Simulação de Detecção de EPI" class="mockup-img">
+                                        <div class="hud-overlay">
+                                            <div class="hud-tag error-tag">SEM ÓCULOS DE PROTEÇÃO</div>
+                                            <div class="hud-tag success-tag">COM ÓCULOS DE PROTEÇÃO</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <p class="image-caption">Esta imagem foi criada com IA</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Slide 2: A Tecnologia (YOLOv8) -->
+                <section class="slide" id="slide-2" data-slide="2">
+                    <div class="slide-content grid-split">
+                        <div class="slide-text">
+                            <div class="badge red-badge">TECNOLOGIA</div>
+                            <h2 class="slide-title">O "Cérebro" do Sistema: YOLOv8</h2>
+                            <p class="subtitle">Personalizando IA de última geração para a Facchini</p>
+                            
+                            <div class="divider"></div>
+
+                            <ul class="bullet-list">
+                                <li>
+                                    <strong class="highlight-text">YOLOv8 (You Only Look Once):</strong>
+                                    <span>Biblioteca pré-treinada de ponta em visão computacional, ideal para detecção veloz em tempo real.</span>
+                                </li>
+                                <li>
+                                    <strong class="highlight-text">Treinamento Customizado:</strong>
+                                    <span>O modelo foi recalibrado com dados específicos para reconhecer o uso correto de óculos no chão de fábrica da Facchini.</span>
+                                </li>
+                                <li>
+                                    <strong class="highlight-text">Adaptação Fina:</strong>
+                                    <span>Ensino de padrões visuais detalhados de colaboradores com e sem óculos de proteção.</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="slide-visual center-flex">
+                            <div class="interactive-diagram">
+                                <div class="step-card active">
+                                    <div class="step-num">01</div>
+                                    <div class="step-details">
+                                        <h4>Câmeras Ativas</h4>
+                                        <p>Captura de vídeo em tempo real</p>
+                                    </div>
+                                </div>
+                                <div class="step-connector"></div>
+                                <div class="step-card active">
+                                    <div class="step-num">02</div>
+                                    <div class="step-details">
+                                        <h4>Análise YOLOv8</h4>
+                                        <p>Processamento instantâneo de imagens</p>
+                                    </div>
+                                </div>
+                                <div class="step-connector"></div>
+                                <div class="step-card active">
+                                    <div class="step-num">03</div>
+                                    <div class="step-details">
+                                        <h4>Base de Dados</h4>
+                                        <p>Registro silencioso da segurança</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Slide 3: A Força-Tarefa (Base de Dados) -->
+                <section class="slide" id="slide-3" data-slide="3">
+                    <div class="slide-content grid-split">
+                        <div class="slide-text">
+                            <div class="badge red-badge">DESAFIOS 1 & 2</div>
+                            <h2 class="slide-title">Força-Tarefa de Dados</h2>
+                            <p class="subtitle">Superação contra o relógio nas primeiras etapas</p>
+                            
+                            <div class="divider"></div>
+
+                            <ul class="bullet-list">
+                                <li>
+                                    <strong class="highlight-text">Adaptação e Atraso Inicial:</strong>
+                                    <span>Entrada tardia no projeto, computadores sem ferramentas prontas (MySQL Workbench) e câmeras locais inoperantes.</span>
+                                </li>
+                                <li>
+                                    <strong class="highlight-text">Agilidade do Time:</strong>
+                                    <span>Abertura rápida de chamados, uso de webcams provisórias e início imediato das gravações.</span>
+                                </li>
+                                <li>
+                                    <strong class="highlight-text">Trabalho em Grupo Roboflow Pro:</strong>
+                                    <span>Uso da janela de teste Pro gratuito para acelerar a catalogação de imagens.</span>
+                                </li>
+                            </ul>
+
+                            <div class="metric-container single-metric">
+                                <div class="metric-box red-glow">
+                                    <span class="metric-number">+50.000</span>
+                                    <span class="metric-label">Fotos no Dataset do Roboflow</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="slide-visual center-flex">
+                            <div class="timeline-visual">
+                                <div class="timeline-point current">
+                                    <div class="timeline-dot"></div>
+                                    <div class="timeline-content">
+                                        <h4>Integração</h4>
+                                        <p>Ajuste de computadores & webcams</p>
+                                    </div>
+                                </div>
+                                <div class="timeline-point current">
+                                    <div class="timeline-dot"></div>
+                                    <div class="timeline-content">
+                                        <h4>Roboflow Pro</h4>
+                                        <p>Aproveitamento da janela gratuita</p>
+                                    </div>
+                                </div>
+                                <div class="timeline-point current">
+                                    <div class="timeline-dot"></div>
+                                    <div class="timeline-content">
+                                        <h4>Força-Tarefa</h4>
+                                        <p>Catalogação manual em tempo recorde</p>
+                                    </div>
+                                </div>
+                                <div class="timeline-point current">
+                                    <div class="timeline-dot"></div>
+                                    <div class="timeline-content">
+                                        <h4>Banco Robusto</h4>
+                                        <p>+50.000 imagens variadas e sem falhas</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Slide 4: Estratégia de Treinamento (Google Colab Pro) -->
+                <section class="slide" id="slide-4" data-slide="4">
+                    <div class="slide-content grid-split">
+                        <div class="slide-text">
+                            <div class="badge red-badge">DESAFIO 3</div>
+                            <h2 class="slide-title">Estratégia de Treinamento</h2>
+                            <p class="subtitle">Contornando gargalos físicos de processamento</p>
+                            
+                            <div class="divider"></div>
+
+                            <ul class="bullet-list">
+                                <li>
+                                    <strong class="highlight-text">Gargalo Local:</strong>
+                                    <span>Treinamento local lento e instável. Equipamentos não suportavam a robustez do "cérebro" da IA.</span>
+                                </li>
+                                <li>
+                                    <strong class="highlight-text">A Workstation de 2012:</strong>
+                                    <span>Apesar de disponibilizada, a GPU antiga (AMD) forçava o processamento para a CPU, travando o progresso.</span>
+                                </li>
+                                <li>
+                                    <strong class="highlight-text">Solução em Nuvem (Google Colab Pro):</strong>
+                                    <span>Investimento em servidores de alta performance. Processamento escalável e velocidade extrema.</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="slide-visual center-flex">
+                            <div class="performance-comparison">
+                                <h3>Hardware Local vs. Google Colab Pro</h3>
+                                <div class="chart-container">
+                                    <div class="chart-bar-group">
+                                        <div class="chart-label">Workstation (CPU)</div>
+                                        <div class="chart-bar-wrapper">
+                                            <div class="chart-bar local-bar" style="width: 15%"></div>
+                                        </div>
+                                        <div class="chart-value">Semanas (Lento / Travamentos)</div>
+                                    </div>
+                                    <div class="chart-bar-group">
+                                        <div class="chart-label">Google Colab Pro (GPU Cloud)</div>
+                                        <div class="chart-bar-wrapper">
+                                            <div class="chart-bar cloud-bar" style="width: 100%"></div>
+                                        </div>
+                                        <div class="chart-value font-red">Horas (Alta Performance)</div>
+                                    </div>
+                                </div>
+                                <div class="colab-benefit-badge">
+                                    <span>✔ Modelo Preciso</span>
+                                    <span>✔ Entrega no Prazo</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                  <!-- Slide 5: O Propósito (Segurança e Prevenção) -->
+                <section class="slide" id="slide-5" data-slide="5">
+                    <div class="slide-content grid-split">
+                        <div class="slide-text">
+                            <div class="badge red-badge">PROPÓSITO</div>
+                            <h2 class="slide-title">Segurança e Prevenção</h2>
+                            <p class="subtitle">Monitorar e prevenir, nunca punir</p>
+                            
+                            <div class="divider"></div>
+ 
+                            <ul class="bullet-list">
+                                <li>
+                                    <strong class="highlight-text">Anotação Silenciosa:</strong>
+                                    <span>Detecção de ausência do EPI gera apenas um registro silencioso no banco de dados.</span>
+                                </li>
+                                <li>
+                                    <strong class="highlight-text">Foco Preventivo:</strong>
+                                    <span>Zero advertências, multas ou infrações aos funcionários. O sistema serve para aprimorar processos de proteção.</span>
+                                </li>
+                                <li>
+                                    <strong class="highlight-text">Campanhas Direcionadas:</strong>
+                                    <span>Uso das estatísticas para identificar as áreas com maior índice de esquecimento de EPI e focar em treinamentos e conscientização.</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="slide-visual center-flex">
+                            <div class="db-logs-panel">
+                                <div class="db-header">
+                                    <div class="db-dot"></div>
+                                    <span>Banco de Dados (Logs de Segurança)</span>
+                                </div>
+                                <div class="db-table-wrapper">
+                                    <table class="db-table">
+                                        <thead>
+                                            <tr>
+                                                <th>Timestamp</th>
+                                                <th>Sensor/Módulo</th>
+                                                <th>Status</th>
+                                                <th>Ação Tomada</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <td>28/05 14:12:05</td>
+                                                <td>Módulo 2 (Solda)</td>
+                                                <td><span class="table-tag warning">Sem Óculos</span></td>
+                                                <td>Registro no Banco (Estatística)</td>
+                                            </tr>
+                                            <tr>
+                                                <td>28/05 14:15:32</td>
+                                                <td>Módulo 2 (Solda)</td>
+                                                <td><span class="table-tag success">EPI OK</span></td>
+                                                <td>Nenhuma (Conformidade)</td>
+                                            </tr>
+                                            <tr>
+                                                <td>28/05 14:18:10</td>
+                                                <td>Módulo 1 (Montagem)</td>
+                                                <td><span class="table-tag warning">Sem Óculos</span></td>
+                                                <td>Registro no Banco (Estatística)</td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Slide 6: Encerramento -->
+                <section class="slide" id="slide-6" data-slide="6">
+                    <div class="slide-content slide-centered">
+                        <div class="badge red-badge">ENCERRAMENTO</div>
+                        <h1 class="main-title text-center">Tecnologia como Aliada da Vida</h1>
+                        <p class="subtitle text-center">Os desafios provam que cuidar de quem faz a Facchini funcionar é o melhor caminho</p>
+                        
+                        <div class="divider center-margin"></div>
+
+                        <div class="closing-cards">
+                            <div class="closing-card">
+                                <h3>Fase de Testes</h3>
+                                <p>Refinamento contínuo da precisão do modelo e melhorias no painel web.</p>
+                            </div>
+                            <div class="closing-card">
+                                <h3>Prevenção Ativa</h3>
+                                <p>Criação de um ambiente seguro e saudável por meio de dados inteligentes.</p>
+                            </div>
+                        </div>
+
+                        <div class="thanks-message">
+                            <h2>Muito obrigado pela atenção!</h2>
+                            <p>Estamos abertos a perguntas e dúvidas.</p>
+                        </div>
+                    </div>
+                </section>
+
+            </div>
+
+            <!-- On-Screen Presentation Controls -->
+            <div class="controls-bar">
+                <button class="control-btn" id="prevBtn" title="Slide Anterior (Seta Esquerda)">
+                    <svg viewBox="0 0 24 24" width="24" height="24"><path fill="currentColor" d="M15.41 16.58L10.83 12l4.58-4.59L14 6l-6 6l6 6l1.41-1.42z"/></svg>
+                </button>
+                <span class="slide-indicator" id="slideIndicator">1 / 6</span>
+                <button class="control-btn" id="nextBtn" title="Próximo Slide (Seta Direita / Espaço)">
+                    <svg viewBox="0 0 24 24" width="24" height="24"><path fill="currentColor" d="M8.59 16.58L13.17 12L8.59 7.41L10 6l6 6l-6 6l-1.41-1.42z"/></svg>
+                </button>
+                <div class="controls-divider"></div>
+                <button class="action-btn" id="themeToggle" title="Alternar Tema Claro">
+                    <svg viewBox="0 0 24 24" width="20" height="20" id="themeIcon"><path fill="currentColor" d="M12 7c-2.76 0-5 2.24-5 5s2.24 5 5 5 5-2.24 5-5-2.24-5-5-5zM2 13h2c.55 0 1-.45 1-1s-.45-1-1-1H2c-.55 0-1 .45-1 1s.45 1 1 1zm18 0h2c.55 0 1-.45 1-1s-.45-1-1-1h-2c-.55 0-1 .45-1 1s.45 1 1 1zM11 2v2c0 .55.45 1 1 1s1-.45 1-1V2c0-.55-.45-1-1-1s-1 .45-1 1zm0 18v2c0 .55.45 1 1 1s1-.45 1-1v-2c0-.55-.45-1-1-1s-1 .45-1 1zM5.99 4.58c-.39-.39-1.03-.39-1.41 0s-.39 1.03 0 1.41l1.06 1.06c.39.39 1.03.39 1.41 0s.39-1.03 0-1.41L5.99 4.58zm12.37 12.37c-.39-.39-1.03-.39-1.41 0s-.39 1.03 0 1.41l1.06 1.06c.39.39 1.03.39 1.41 0s.39-1.03 0-1.41l-1.06-1.06zm1.06-10.96c.39-.39.39-1.03 0-1.41s-1.03-.39-1.41 0l-1.06 1.06c-.39.39-.39 1.03 0 1.41s1.03.39 1.41 0l1.06-1.06zM7.05 18.01c.39-.39.39-1.03 0-1.41s-1.03-.39-1.41 0l-1.06 1.06c-.39.39-.39 1.03 0 1.41s1.03.39 1.41 0l1.06-1.06z"/></svg>
+                </button>
+                <button class="action-btn" id="notesToggle" title="Ver Roteiro / Modo Palestrante">
+                    <svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M21 3H3c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h18c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H3V5h18v14zm-10-7h9v2h-9zm0-3h9v2h-9zm0 6h9v2h-9zM5 7h4v4H5zm0 6h4v4H5z"/></svg>
+                    <span>Roteiro</span>
+                </button>
+            </div>
+        </main>
+
+        <!-- Speaker Notes Panel (Right Side Panel) -->
+        <aside class="speaker-notes-panel" id="speakerNotesPanel">
+            <div class="notes-header">
+                <h3>🗣️ Roteiro do Apresentador</h3>
+                <button class="close-notes" id="closeNotesBtn" title="Fechar Roteiro">×</button>
+            </div>
+            <div class="notes-content">
+                <!-- Slide 1 Notes -->
+                <div class="note-item active" id="note-1">
+                    <div class="note-badge">Slide 1: Introdução</div>
+                    <p class="note-text">
+                        "Olá a todos. Bom dia / Boa tarde. Gostaria de apresentar a vocês o nosso projeto: um protótipo de um sistema web focado inteiramente na segurança dos nossos colaboradores. O nosso objetivo principal com esse sistema é utilizar as câmeras da empresa para reconhecer, de forma automática, se um funcionário está utilizando ou não os óculos de proteção, o nosso EPI."
+                    </p>
+                </div>
+                
+                <!-- Slide 2 Notes -->
+                <div class="note-item" id="note-2">
+                    <div class="note-badge">Slide 2: A Tecnologia</div>
+                    <p class="note-text">
+                        "Dentro deste projeto em grupo, a minha responsabilidade foi criar e treinar o 'cérebro' do nosso sistema. Para isso, escolhemos trabalhar com uma tecnologia de ponta chamada YOLOv8. O YOLOv8 é uma biblioteca de Inteligência Artificial pré-treinada, o que significa que ele já 'nasce' sabendo identificar formas e objetos gerais. O nosso grande trabalho aqui foi personalizar essa inteligência. Nós pegamos esse modelo e fizemos um treinamento específico para adequá-lo à necessidade exata da Facchini."
+                    </p>
+                </div>
+
+                <!-- Slide 3 Notes -->
+                <div class="note-item" id="note-3">
+                    <div class="note-badge">Slide 3: Força-Tarefa</div>
+                    <p class="note-text">
+                        "Mas para treinar uma Inteligência Artificial desse porte, o caminho foi desafiador e exigiu muita agilidade do nosso time. Como fomos integrados ao projeto em cima da hora, tivemos que correr contra o tempo. Inicialmente, passamos por aquele período natural de adaptação, onde nem todos do grupo tinham computadores prontos ou ferramentas específicas instaladas, como o MySQL Workbench, e as câmeras do Módulo 1 ainda não estavam operacionais. Para resolver isso rapidamente e não travar o projeto, abrimos chamados, conseguimos webcams provisórias e começamos a gravar o que precisávamos. Foi aí que a turma inteira se uniu em uma verdadeira força-tarefa: usando a plataforma Roboflow, nós aproveitamos uma janela de teste gratuito do plano Pro e, em apenas 15 dias, selecionamos e catalogamos manualmente mais de 50 mil fotos! Fizemos isso correndo contra o tempo para garantir um volume gigante de imagens com variedades, evitando falhas e garantindo que a IA fosse precisa."
+                    </p>
+                </div>
+
+                <!-- Slide 4 Notes -->
+                <div class="note-item" id="note-4">
+                    <div class="note-badge">Slide 4: Processamento</div>
+                    <p class="note-text">
+                        "Depois de criar a base de dados, veio o desafio do processamento. Como o 'cérebro' do nosso protótipo é um arquivo robusto e muito pesado, tentar fazer o treinamento de forma local nos computadores disponíveis se mostrou inviável. O processo demoraria semanas ou os equipamentos travavam pelo esforço excessivo. A empresa chegou a nos disponibilizar uma Workstation, mas por ser um modelo mais antigo, de 2012 com placa AMD, ela acabava direcionando todo o esforço para o processador (CPU), gerando o mesmo gargalo. Percebendo que o tempo estava curto para entregar o protótipo, o grupo tomou uma decisão estratégica: nos unimos e investimos em uma assinatura do Google Colab Pro. Com isso, levamos o treinamento para as nuvens, utilizando servidores de alta performance. Essa solução agilizou drasticamente o processo, nos permitindo entregar um modelo muito mais preciso, efetivo e dentro do prazo."
+                    </p>
+                </div>
+
+                <!-- Slide 5 Notes -->
+                <div class="note-item" id="note-5">
+                    <div class="note-badge">Slide 5: Propósito</div>
+                    <p class="note-text">
+                        "E com todo esse esforço superado, chegamos ao funcionamento do nosso protótipo. Como ele funciona no dia a dia? No momento em que a câmera filmar algum colaborador sem os óculos de EPI, o sistema vai apenas anotar o ocorrido em nosso banco de dados. Quero reforçar e deixar muito claro que o objetivo deste projeto não é gerar infrações, advertências ou punições para os funcionários. É estritamente para anotação e monitoramento. O objetivo é fornecer dados para que a equipe de segurança do trabalho entenda onde estão os riscos e possa direcionar campanhas de conscientização e treinamentos preventivos. O nosso foco é a segurança e o bem-estar de quem está no chão de fábrica."
+                    </p>
+                </div>
+
+                <!-- Slide 6 Notes -->
+                <div class="note-item" id="note-6">
+                    <div class="note-badge">Slide 6: Conclusão</div>
+                    <p class="note-text">
+                        "Acreditamos que a tecnologia deve ser uma aliada da vida e da prevenção de acidentes. Como este é um protótipo, estamos em fase de testes e aprimoramentos, mas os desafios que superamos para construí-lo só provam o quanto essa ferramenta é viável e poderosa para cuidar de quem faz a Facchini funcionar. Muito obrigado pela atenção de todos. Estamos abertos a dúvidas!"
+                    </p>
+                </div>
+            </div>
+            <div class="notes-footer">
+                <span>Dica: Use as setas ← e → do teclado para navegar.</span>
+            </div>
+        </aside>
+    </div>
+
+    <!-- Script file -->
+    <script src="app.js"></script>
+</body>
+</html>
